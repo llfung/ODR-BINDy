@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+doi: 10.5281/zenodo.16614237
+title: "ODR-BINDy"
+authors:
+  - family-names: "Fung"
+    given-names: "Lloyd"
+    orcid: "0000-0002-1775-5093"
+date-released: 2025-08-01
+version: "1.0.0"
+url: "https://github.com/llfung/ODR-BINDy"
