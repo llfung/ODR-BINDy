@@ -23,7 +23,7 @@ Run the Lorenz63 example `Lorenz.m` in MATLAB and start exploring!
 This is a MATLAB package and should work out-of-the-box with `MATLAB R2024a+`. You should add all folders into your MATLAB path before running. The command `addpath(genpath('./'));` should add the path for you automatically when you call it at the top directory.
 
 ## Documentation
-[This paper](https://arxiv.org/abs/2507.23426) introduce the theoretical background and some preliminary test on the performance of `ODR-BINDy`. You may also want to check out [our previous work](https://royalsocietypublishing.org/doi/full/10.1098/rspa.2024.0200), which detailed the advantage of selecting model by maximising Bayesian evidence.
+[This paper](https://doi.org/10.1145/3831701) introduce the theoretical background and some preliminary test on the performance of `ODR-BINDy`. You may also want to check out [our previous work](https://royalsocietypublishing.org/doi/full/10.1098/rspa.2024.0200), which detailed the advantage of selecting model by maximising Bayesian evidence.
 
 We welcome more thorough documentation contribution from the community. Get in touch!
 
